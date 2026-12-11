@@ -5,9 +5,9 @@ import { MathUtils, LoopOnce, LoopRepeat } from "three";
 
 function Character() {
   const group = useRef();
-  const { scene } = useGLTF("/models/female-adult-01.glb");
-  const idle = useGLTF("/models/idle.glb");
-  const wave = useGLTF("/models/wave.glb");
+  const { scene } = useGLTF(`${import.meta.env.BASE_URL}models/female-adult-01.glb`);
+const idle = useGLTF(`${import.meta.env.BASE_URL}models/idle.glb`);
+const wave = useGLTF(`${import.meta.env.BASE_URL}models/wave.glb`);
 
   const clips = useMemo(() => {
     const idleClip = idle.animations[0].clone();
