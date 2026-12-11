@@ -3,17 +3,32 @@ import { useGLTF, useAnimations } from "@react-three/drei";
 import { useFrame } from "@react-three/fiber";
 import { MathUtils, LoopOnce, LoopRepeat } from "three";
 
+// Model paths
+const basePath = import.meta.env.BASE_URL;
+
+const modelPath = `${basePath}models/female-adult-01.glb`;
+const idlePath = `${basePath}models/idle.glb`;
+const wavePath = `${basePath}models/wave.glb`;
+
+// Preload models and animations
+useGLTF.preload(modelPath);
+useGLTF.preload(idlePath);
+useGLTF.preload(wavePath);
+
 function Character() {
   const group = useRef();
-  const { scene } = useGLTF(`${import.meta.env.BASE_URL}models/female-adult-01.glb`);
-const idle = useGLTF(`${import.meta.env.BASE_URL}models/idle.glb`);
-const wave = useGLTF(`${import.meta.env.BASE_URL}models/wave.glb`);
+
+  const { scene } = useGLTF(modelPath);
+  const idle = useGLTF(idlePath);
+  const wave = useGLTF(wavePath);
 
   const clips = useMemo(() => {
     const idleClip = idle.animations[0].clone();
     idleClip.name = "Idle";
+
     const waveClip = wave.animations[0].clone();
     waveClip.name = "Wave";
+
     return [idleClip, waveClip];
   }, [idle.animations, wave.animations]);
 
@@ -39,6 +54,7 @@ const wave = useGLTF(`${import.meta.env.BASE_URL}models/wave.glb`);
       waveAction.reset();
       waveAction.setLoop(LoopOnce, 1);
       waveAction.clampWhenFinished = true;
+
       idleAction.crossFadeTo(waveAction, 0.5, false);
       waveAction.play();
 
@@ -71,7 +87,11 @@ const wave = useGLTF(`${import.meta.env.BASE_URL}models/wave.glb`);
 
   return (
     <group ref={group}>
-      <primitive object={scene} scale={1.5} position={[0, -1.3, 0]} />
+      <primitive
+        object={scene}
+        scale={1.5}
+        position={[0, -1.3, 0]}
+      />
     </group>
   );
 }
