@@ -56,6 +56,7 @@ function App() {
         <a
           href={`${import.meta.env.BASE_URL}Devipriya_Resume.pdf`}
           download
+          className="resume-btn"
         >
           Download Resume
         </a>
