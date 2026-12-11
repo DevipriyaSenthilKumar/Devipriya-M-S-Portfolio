@@ -42,7 +42,7 @@ function App() {
 
       {/* Navigation Bar */}
       <nav className="navbar">
-        <h2 className="logo">DP😊<span></span></h2>
+        <h2 className="logo">DP<span></span></h2>
 
         <ul className="nav-links">
           <li><a href="#home">Home</a></li>
