@@ -549,7 +549,7 @@ section {
   }
 
   .resume-btn {
-    display: none;
+    display: inline-block;
   }
 
   .hero {
