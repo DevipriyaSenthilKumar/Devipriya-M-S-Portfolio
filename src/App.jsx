@@ -340,6 +340,20 @@ function App() {
             >
               LinkedIn ↗
             </a>
+            <a
+              href="https://www.hackerrank.com/profile/msdevipriya06"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Hackerank ↗
+            </a>
+            <a
+              href="https://leetcode.com/u/Devipriya_6/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Leetcode ↗
+            </a>
           </div>
         </div>
       </section>
