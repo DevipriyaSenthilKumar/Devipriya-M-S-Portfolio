@@ -1,9 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg-primary: #FAF7F4;
+  --bg-secondary: #F2E9E5;
+  --bg-card: #FFFCFA;
+
+  --accent-primary: #A96F7C;
+  --accent-secondary: #B99AAE;
+
+  --text-primary: #342B2D;
+  --text-secondary: #716568;
+  --text-muted: #95868A;
+
+  --border-color: rgba(105, 75, 80, 0.14);
+
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(169, 111, 124, 0.18);
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Manrope', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+::selection {
+  background: var(--accent-primary);
+  color: white;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+}
+
+p {
+  font-weight: 400;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #765064;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* Editorial typography */
+
+.editorial-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.tech-label {
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 1px;
+}
+/* =================================
+   WARM EDITORIAL COLOUR THEME
+================================= */
+
+/* Main background */
+body,
+.portfolio {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Navigation */
+.navbar {
+  background: rgba(250, 247, 244, 0.92);
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Hero */
+.hero {
+  background:
+    radial-gradient(
+      circle at 80% 30%,
+      rgba(185, 154, 174, 0.16),
+      transparent 35%
+    ),
+    var(--bg-primary);
+}
+
+.hero::before {
+  background: radial-gradient(
+    circle,
+    rgba(169, 111, 124, 0.12),
+    transparent 70%
+  );
+}
+
+/* Character background */
+.character-stage::before {
+  background: radial-gradient(
+    ellipse,
+    rgba(185, 154, 174, 0.25),
+    rgba(169, 111, 124, 0.08) 50%,
+    transparent 75%
+  );
+}
+
+/* Section backgrounds */
+.about-section,
+.projects-section,
+.experience-section,
+.contact-section {
+  background: var(--bg-secondary);
+}
+
+.skills-section {
+  background: var(--bg-primary);
+}
+
+/* Cards */
+.skill-group,
+.internship-card,
+.achievement-content,
+.contact-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+/* Project separators */
+.project-list,
+.project-item {
+  border-color: var(--border-color);
+}
+
+/* Skill tags */
+.skill-tags span,
+.about-interests span {
+  background: rgba(169, 111, 124, 0.035);
+  border-color: var(--border-color);
+}
+
+/* Form fields */
+.form-group input,
+.form-group textarea {
+  background: #FFFFFF;
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+/* Buttons */
+.resume-btn,
+.project-btn,
+.contact-submit {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #FFFFFF;
+}
+
+.resume-btn:hover,
+.project-btn:hover,
+.contact-submit:hover {
+  background: #8F5967;
+  border-color: #8F5967;
+  color: #FFFFFF;
+}
+
+/* Footer */
+.footer {
+  background: #EEE4E1;
+  color: var(--text-secondary);
+  border-color: var(--border-color);
+}
+
+/* Hover effects */
+.skill-group:hover,
+.internship-card:hover,
+.achievement-content:hover,
+.project-item:hover {
+  border-color: rgba(169, 111, 124, 0.5);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--accent-primary);
 }
