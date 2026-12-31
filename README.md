@@ -7,6 +7,12 @@ I'm an aspiring software developer passionate about building practical applicati
 🌐 **Explore my portfolio:**  
 https://devipriyasenthilkumar.github.io/Devipriya-M-S-Portfolio/
 
+## 🌐 Portfolio Preview
+
+![My Portfolio](./screenshots/portfolio-preview.png)
+
+[Visit My Live Portfolio](https://devipriyasenthilkumar.github.io/Devipriya-M-S-Portfolio/)
+
 ---
 
 ## 👩‍💻 About Me
