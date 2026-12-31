@@ -1,16 +1,69 @@
-# React + Vite
+# Hi, I'm Devipriya M S! 👋
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### AI & Data Science Student | Full-Stack Developer
 
-Currently, two official plugins are available:
+I'm an aspiring software developer passionate about building practical applications using AI, modern web technologies, and creative problem-solving.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Explore my portfolio:**  
+https://devipriyasenthilkumar.github.io/Devipriya-M-S-Portfolio/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 👩‍💻 About Me
 
-## Expanding the ESLint configuration
+- 🎓 AI & Data Science Engineering Student
+- 💻 Interested in Full-Stack Development, AI and Machine Learning
+- 🌱 Continuously learning and building real-world projects
+- 🔍 Interested in Software Development and Generative AI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technical Skills
+
+**Programming:** Python, Java, JavaScript
+
+**Frontend:** HTML, CSS, React.js
+
+**Backend:** Node.js, Express.js, Flask, FastAPI
+
+**Database:** MySQL, MongoDB, SQLite
+
+**AI & ML:** Machine Learning, Deep Learning, LLMs, RAG, OCR
+
+**Tools:** Git, GitHub, VS Code
+
+## 🚀 Featured Projects
+
+### 1. MediBridge
+A multilingual application that helps users understand medical reports and prescriptions in English, Hindi and Tamil.
+
+**Technologies:** Python, FastAPI, OCR, Tesseract, LLM
+
+### 2. Real-Time Chat Application
+A real-time messaging application with authentication, image sharing and online/offline status.
+
+**Technologies:** React, Node.js, Express.js, Socket.io, JWT
+
+### 3. Face Recognition Attendance System
+An attendance management system using face recognition with duplicate-entry prevention and attendance reports.
+
+**Technologies:** Python, Flask, OpenCV, MediaPipe, SQLite
+
+### 4. Government Scheme Recommendation System
+An AI-powered project exploring personalized government scheme recommendations and eligibility verification using Hybrid RAG.
+
+**Technologies:** Python, RAG, BM25, Embeddings, Cross-Encoder
+
+## 🏆 Achievements
+
+- First Prize – Best Paper Presentation, Auxilium College, Vellore (2026).
+
+## 📫 Connect With Me
+
+- **GitHub:** https://github.com/DevipriyaSenthilKumar
+- **LinkedIn:** https://www.linkedin.com/in/devipriya-senthil-kumar-1221672a4/
+- **LeetCode:** https://leetcode.com/u/Devipriya_6/
+- **HackerRank:** https://www.hackerrank.com/profile/msdevipriya06
+- **Email:** msdevipriya06@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
