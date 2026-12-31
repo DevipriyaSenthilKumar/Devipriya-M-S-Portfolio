@@ -113,20 +113,12 @@ const [formStatus, setFormStatus] = useState("");
 
     <div className="character-stage">
 
-      <Canvas camera={{ position: [0, 1, 5], fov: 35 }}>
-
-        <ambientLight intensity={1.5} />
-
-        <directionalLight
-          position={[3, 5, 5]}
-          intensity={2}
-        />
-
-        <Suspense fallback={null}>
-          <Character />
-        </Suspense>
-
-      </Canvas>
+      <div className="hero-image">
+  <img
+    src={`${import.meta.env.BASE_URL}images/devipriya.jpg`}
+    alt="Devipriya M S"
+  />
+</div>
 
     </div>
 
@@ -145,47 +137,48 @@ const [formStatus, setFormStatus] = useState("");
       <h2>
         Curious mind.
         <br />
-        <span className="editorial-text">Practical builder.</span>
+        <span className="editorial-text">Always creating.</span>
       </h2>
 
       <p className="about-subtitle">
-        Turning ideas into useful digital experiences.
+        Learning by building. Growing through experience.
       </p>
     </div>
 
     <div className="about-content">
 
       <p className="about-intro">
-        I'm Devipriya M S, an AI & Data Science student
-        who enjoys building applications and exploring
-        how technology can solve everyday problems.
+        I'm Devipriya M S, an AI & Data Science engineering
+        student who enjoys turning ideas into applications
+        that people can actually use.
       </p>
 
       <p>
-        My interests span Full-Stack Development and
-        Artificial Intelligence. I enjoy working with
-        Java, Python, React and backend technologies,
-        while learning how different parts of an application
-        come together to create a useful product.
+        I work with technologies like Python, Java, React
+        and Node.js, exploring both frontend and backend
+        development. I'm particularly interested in how
+        Artificial Intelligence can make everyday software
+        more useful and accessible.
       </p>
 
       <p>
-        Through projects involving real-time communication,
-        face recognition and AI-powered document understanding,
-        I've been developing my skills by turning concepts
-        into working applications.
+        From building real-time chat applications and
+        face recognition systems to exploring AI-powered
+        document understanding, I enjoy learning through
+        hands-on projects and solving practical challenges.
       </p>
 
       <p>
-        I'm continuously learning, experimenting with new
-        technologies and looking for opportunities to grow
-        as a software developer.
+        I believe good development comes from curiosity,
+        consistent practice and the willingness to keep
+        improving. I'm looking forward to building more,
+        learning more and growing as a developer.
       </p>
 
       <div className="about-interests">
         <span>Full-Stack Development</span>
         <span>Artificial Intelligence</span>
-        <span>Problem Solving</span>
+        <span>Creative Problem Solving</span>
       </div>
 
     </div>
@@ -203,10 +196,12 @@ const [formStatus, setFormStatus] = useState("");
 
     <div className="skills-heading">
       <div>
-        <h2>Technologies I <span className="editorial-text">work with.</span></h2>
+        <h2>
+          My technical <span className="editorial-text">toolkit.</span>
+        </h2>
         <p className="skills-intro">
-          Languages, frameworks and tools I use to build applications
-          and explore new ideas.
+          Technologies and tools I've explored through learning
+          and hands-on project development.
         </p>
       </div>
 
@@ -218,7 +213,7 @@ const [formStatus, setFormStatus] = useState("");
       <div className="skill-group">
         <span className="skill-number">01</span>
         <h3>Programming Languages</h3>
-        <p className="skill-description">Writing logic and solving problems.</p>
+        <p className="skill-description">Building logic and solving problems.</p>
 
         <div className="skill-tags">
           <span>Java</span>
@@ -230,57 +225,60 @@ const [formStatus, setFormStatus] = useState("");
       <div className="skill-group">
         <span className="skill-number">02</span>
         <h3>Frontend Development</h3>
-        <p className="skill-description">Building responsive user interfaces.</p>
+        <p className="skill-description">Creating responsive interfaces.</p>
 
         <div className="skill-tags">
           <span>HTML</span>
           <span>CSS</span>
-          <span>React</span>
+          <span>React.js</span>
         </div>
       </div>
 
       <div className="skill-group">
         <span className="skill-number">03</span>
-        <h3>Backend & Database</h3>
-        <p className="skill-description">Application logic and data management.</p>
+        <h3>Backend Development</h3>
+        <p className="skill-description">Building application functionality.</p>
 
         <div className="skill-tags">
           <span>Node.js</span>
           <span>Express.js</span>
-          <span>MySQL</span>
-          <span>MongoDB</span>
+          <span>Flask</span>
+          <span>FastAPI</span>
         </div>
       </div>
 
       <div className="skill-group">
         <span className="skill-number">04</span>
-        <h3>AI & Machine Learning</h3>
-        <p className="skill-description">Exploring intelligent applications.</p>
+        <h3>Databases & AI</h3>
+        <p className="skill-description">Working with data and intelligent applications.</p>
+
+        <div className="skill-tags">
+          <span>MySQL</span>
+          <span>MongoDB</span>
+          <span>SQLite</span>
+          <span>OpenCV</span>
+        </div>
+      </div>
+
+      <div className="skill-group">
+        <span className="skill-number">05</span>
+        <h3>AI Concepts & Tools</h3>
+        <p className="skill-description">Exploring modern AI technologies.</p>
 
         <div className="skill-tags">
           <span>Machine Learning</span>
           <span>LLMs</span>
           <span>RAG</span>
           <span>Agentic AI</span>
-        </div>
-      </div>
-
-      <div className="skill-group">
-        <span className="skill-number">05</span>
-        <h3>Tools & Frameworks</h3>
-        <p className="skill-description">Tools used in development and projects.</p>
-
-        <div className="skill-tags">
           <span>Git</span>
           <span>GitHub</span>
-          <span>Flask</span>
-          <span>OpenCV</span>
         </div>
       </div>
 
     </div>
 
   </div>
+
 
 </section>
       {/* Projects Section */}
