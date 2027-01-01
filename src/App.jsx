@@ -5,42 +5,78 @@ import Character from "./Character";
 
 function App() {
   const roles = [
-    "AI & Data Science Student",
-    "Full-Stack Developer",
-    "Creative Problem Solver"
-  ];
+  "AI & Data Science Student",
+  "Full-Stack Developer",
+  "Creative Problem Solver"
+];
 
-  const [roleIndex, setRoleIndex] = useState(0);
-  const [displayText, setDisplayText] = useState("");
-  const [deleting, setDeleting] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
+const [roleIndex, setRoleIndex] = useState(0);
+const [displayText, setDisplayText] = useState("");
+const [deleting, setDeleting] = useState(false);
+
+const [isSubmitting, setIsSubmitting] = useState(false);
 const [formStatus, setFormStatus] = useState("");
 
-  useEffect(() => {
-    const currentRole = roles[roleIndex];
+// Your existing role animation
+useEffect(() => {
+  const currentRole = roles[roleIndex];
 
-    const timer = setTimeout(() => {
-      if (!deleting) {
-        setDisplayText(currentRole.substring(0, displayText.length + 1));
+  const timer = setTimeout(() => {
+    if (!deleting) {
+      setDisplayText(currentRole.substring(0, displayText.length + 1));
 
-        if (displayText.length === currentRole.length) {
-          setTimeout(() => setDeleting(true), 1000);
-        }
-      } else {
-        setDisplayText(currentRole.substring(0, displayText.length - 1));
-
-        if (displayText.length === 0) {
-          setDeleting(false);
-          setRoleIndex((prev) => (prev + 1) % roles.length);
-        }
+      if (displayText.length === currentRole.length) {
+        setTimeout(() => setDeleting(true), 1000);
       }
-    }, deleting ? 50 : 100);
+    } else {
+      setDisplayText(currentRole.substring(0, displayText.length - 1));
 
-    return () => clearTimeout(timer);
-  }, [displayText, deleting, roleIndex]);
+      if (displayText.length === 0) {
+        setDeleting(false);
+        setRoleIndex((prev) => (prev + 1) % roles.length);
+      }
+    }
+  }, deleting ? 50 : 100);
 
-  return (
-    <div className="portfolio">
+  return () => clearTimeout(timer);
+}, [displayText, deleting, roleIndex]);
+
+// ADD THE TERMINAL ANIMATION HERE
+const [terminalText, setTerminalText] = useState("");
+
+useEffect(() => {
+  const text = `# Welcome to my developer space
+
+$ whoami
+Devipriya M S
+
+$ education
+AI & Data Science Student
+
+$ area of interests 
+Full-Stack Development
+Artificial Intelligence
+Software Engineering
+
+$ current_status
+Learning, building and growing...`;
+
+  let index = 0;
+
+  const timer = setInterval(() => {
+    index++;
+    setTerminalText(text.slice(0, index));
+
+    if (index >= text.length) {
+      clearInterval(timer);
+    }
+  }, 60);
+
+  return () => clearInterval(timer);
+}, []);
+
+return (
+  <div className="portfolio">
 
       {/* Navigation Bar */}
       <nav className="navbar">
@@ -105,20 +141,47 @@ const [formStatus, setFormStatus] = useState("");
 
     </div>
 
-    
   </div>
-
 
   <div className="hero-center">
 
-    <div className="character-stage">
+    <div className="terminal-window">
 
-      <div className="hero-image">
-  <img
-    src={`${import.meta.env.BASE_URL}images/devipriya.jpg`}
-    alt="Devipriya M S"
-  />
-</div>
+      {/* Terminal Header */}
+      <div className="terminal-header">
+
+        <div className="terminal-dots">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <span className="terminal-title">
+          devipriya@portfolio: ~
+        </span>
+
+      </div>
+
+      {/* Terminal Content */}
+      <div className="terminal-body">
+
+        <pre className="terminal-typing">
+          {terminalText}
+          <span className="terminal-cursor">▋</span>
+        </pre>
+
+      </div>
+
+      {/* Terminal Footer */}
+      <div className="terminal-footer">
+
+        <span>UTF-8</span>
+        <span>JavaScript</span>
+        <span className="terminal-available">
+          ● Available for opportunities
+        </span>
+
+      </div>
 
     </div>
 
